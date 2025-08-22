@@ -2,10 +2,17 @@ import java.util.ArrayList;
 import java.util.Scanner;
 
 class Usuario {
-private Stringgit add .git branchgit config --global user.email "seuemail@exemplo.com"git config --global user.name "Will Kkj" nome;
+private String nome;
 private int idade;
 private String sexo;
 private String cidade;
+
+public  Usuario( String nome, int idade, String sexo, String cidade) {
+ this.nome = nome;
+ this.idade = idade;
+ this.sexo = sexo;
+ this.cidade = cidade;
+}
 
         }
 
